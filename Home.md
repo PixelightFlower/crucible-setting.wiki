@@ -4,5 +4,5 @@ Let's test this jazz out
 
 [dddd](/PixelightFlower/crucible-setting/wiki/Cosmology)
 
-![f](PixelightFlower/crucible-setting/wiki/Wheel-Diagram.png "gluh")
+![f](PixelightFlower/crucible-setting/wiki/Images/Wheel-Diagram.png "gluh")
 
