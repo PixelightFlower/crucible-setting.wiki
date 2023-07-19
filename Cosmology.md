@@ -1,7 +1,7 @@
 # Cosmology
 <p>The shape of the Crucible (alternatively called the Wheel) Cosmos. The nature of the universe, a summary of its elements and the nature of being.</p>
 
-![](https://github.com/PixelightFlower/crucible-setting/blob/main/Setting_Bible/images/Wheel_Diagram.png)
+![](PixelightFlower/crucible-setting/blob/main/Setting_Bible/images/Wheel_Diagram.png)
 
 <h2>Shape of the Universe</h2>
 
