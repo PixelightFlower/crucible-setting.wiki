@@ -4,4 +4,4 @@ Let's test this jazz out
 
 [dddd](/PixelightFlower/crucible-setting/wiki/Cosmology)
 
-![](PixelightFlower/crucible-setting/main/Setting_Bible/images/Wheel_Diagram.png)
+![f](/PixelightFlower/crucible-setting/main/Setting_Bible/images/Wheel_Diagram.png)
