@@ -2,4 +2,4 @@ Welcome to the crucible-setting wiki!
 
 Let's test this jazz out
 
-![dddd](/wiki/Cosmology)
+[dddd](/wiki/Cosmology)
