@@ -19,7 +19,7 @@
 
 <h2>Elements</h2>
 
-![A diagram of the elements of the Crucible Cosmos arranged in a circle. Clockwise: white bone dust, red blood, orange amber, yellow bile, black iron, green glass, liquid blue metal, purple tinted sugar. In the center are three more elements, salt in the shape of a perfect white cube, ovum in the shape of a black egg with an infinity symbol in its center, slime in the shape of an oozing colour wheel.](/Setting_Bible/images/Elemental_Diagram.png "Diagram of the Alchemical Elements of the Crucible Cosmos by pixelightflower")
+![Elemental_Diagram_v2](https://github.com/PixelightFlower/crucible-setting/assets/103522310/aac385f7-c258-444c-8afa-93b63c908979)
 
 <p>The elements of the Wheel are differentiated by the elements representing the 8 entities and the three elements that make up all living beings of the Wheel.</p>
 <h3>Elements of Being, from which all other elements are derived</h3>
