@@ -19,7 +19,7 @@
 
 <h2>Elements</h2>
 
-![Elemental_Diagram_v2](https://github.com/PixelightFlower/crucible-setting/assets/103522310/aac385f7-c258-444c-8afa-93b63c908979)
+
 
 <p>The elements of the Wheel are differentiated by the elements representing the 8 entities and the three elements that make up all living beings of the Wheel.</p>
 <h3>Elements of Being, from which all other elements are derived</h3>
