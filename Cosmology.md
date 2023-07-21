@@ -1,5 +1,5 @@
 # Cosmology
-<p>The shape of the Crucible (alternatively called the Wheel) Cosmos. The nature of the universe, a summary of its elements and the nature of being.</p>
+<p>The shape of The Wheel Cosmos. The nature of the universe, a summary of its elements and the nature of being.</p>
 
 <h2>Shape of the Universe</h2>
 
