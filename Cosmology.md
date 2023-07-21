@@ -1,13 +1,11 @@
 # Cosmology
 <p>The shape of the Crucible (alternatively called the Wheel) Cosmos. The nature of the universe, a summary of its elements and the nature of being.</p>
 
-![](https://github.com/PixelightFlower/crucible-setting/assets/103522310/012e93f7-d5c4-48a8-80d0-f26110a5057c)
+![A diagram of the Crucible Cosmos. In the center is a rust coloured basin with 8 spouts called the Crucible. Surrounding the Crucible is a circle of 8 colours. Clockwise: white with a stylized cage, red with a stylized drop of blood, orange in the shape of the sun, yellow in the shape of the alchemical symbol for arsenic stylized like an hourglass, black in the shape of a key, green in the shape of a plant sprout with two spiral leaves, blue in the shape of a stylized mirror and purple in the shape of a wrapped candy with a spiral in its center.](https://github.com/PixelightFlower/crucible-setting/assets/103522310/012e93f7-d5c4-48a8-80d0-f26110a5057c)
 
 <h2>Shape of the Universe</h2>
 
 ![Wheel_Cross_Section](https://github.com/PixelightFlower/crucible-setting/assets/103522310/593a2edf-e6a7-4fde-8db9-c9dc9daefe12)
-
-![A diagram of the Crucible Cosmos. In the center is a rust coloured basin with 8 spouts called the Crucible. Surrounding the Crucible is a circle of 8 colours. Clockwise: white with a stylized cage, red with a stylized drop of blood, orange in the shape of the sun, yellow in the shape of the alchemical symbol for arsenic stylized like an hourglass, black in the shape of a key, green in the shape of a plant sprout with two spiral leaves, blue in the shape of a stylized mirror and purple in the shape of a wrapped candy with a spiral in its center.](crucible-setting/blob/main/Setting_Bible/images/Wheel_Diagram.png "Diagram of the Crucible Cosmos by pixelightflower")
 
 <h3>The Wheel</h3>
 <p>The Wheel Cosmos is a universe built on three principles: The Rule of Threes, The Inevitable Revolution and Duality. Most things come in sets or multiples of three, or in opposing pairs. The shape of things tends toward circles, an Inevitable Revolution. Because of this, there exists a circular series of worlds called Spokes named for how they radiate around a mega structure called the Basin in a wheel shape. These spokes are what is spoken of when The Wheel is discussed. They exist in a specific sequence placed opposite their oppositional world. Each Spoke is the realm of an Entity. These Entities are sometimes called the Prismatica and are the living embodiment of some essential notion of life as we'd understand it. They are also each associated with a colour of visible light as well as white and black. (Do other Entities associated with colours outside of the human perception exist? Yes, but they represent qualities that are not relevant to a human like experience.)</p>
