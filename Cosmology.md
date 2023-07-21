@@ -5,6 +5,8 @@
 
 <h2>Shape of the Universe</h2>
 
+![Wheel_Cross_Section](https://github.com/PixelightFlower/crucible-setting/assets/103522310/593a2edf-e6a7-4fde-8db9-c9dc9daefe12)
+
 ![A diagram of the Crucible Cosmos. In the center is a rust coloured basin with 8 spouts called the Crucible. Surrounding the Crucible is a circle of 8 colours. Clockwise: white with a stylized cage, red with a stylized drop of blood, orange in the shape of the sun, yellow in the shape of the alchemical symbol for arsenic stylized like an hourglass, black in the shape of a key, green in the shape of a plant sprout with two spiral leaves, blue in the shape of a stylized mirror and purple in the shape of a wrapped candy with a spiral in its center.](crucible-setting/blob/main/Setting_Bible/images/Wheel_Diagram.png "Diagram of the Crucible Cosmos by pixelightflower")
 
 <h3>The Wheel</h3>
@@ -19,7 +21,7 @@
 
 <h2>Elements</h2>
 
-
+![Elemental_Diagram_v2](https://github.com/PixelightFlower/crucible-setting/assets/103522310/e82c3df6-e287-4707-b87b-845e54b12c0b)
 
 <p>The elements of the Wheel are differentiated by the elements representing the 8 entities and the three elements that make up all living beings of the Wheel.</p>
 <h3>Elements of Being, from which all other elements are derived</h3>
