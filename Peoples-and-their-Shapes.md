@@ -1,32 +1,6 @@
 # Peoples of The Wheel
 <p>A Summary of the various Peoples of The Wheel, their unique morphologies and abilities.
 
-<details>
-<summary><h2>Table of Contents</h2></summary>
-<h3>Species</h3>
-<ul>
-  <li>Dis Chimera</li>
-  <li>Crowns</li>
-  <li>Grave Dogs</li>
-  <li>Dreaming Harts</li>
-  <li>Sea Horses</li>
-  <li>Dust Moths</li>
-  <li>Guild Bees</li>
-  <li>Bone Wasps</li>
-  <li>Bloom Olm</li>
-  <li>Flower Dragons</li>
-  <li>Rot Rats</li>
-  <li>Sol Bats</li>
-</ul>
-<h3>Uncommon Variations</h3>
-<ul>
-  <li>Titans</li>
-  <li>Teacups</li>
-  <li>Living Dolls</li>
-  <li>Wandering Spirits</li>
-</ul>
-</details>
-
 <h2>Species</h2>
 <h3>Carnal Chimera</h3>
 <ul>
