@@ -125,3 +125,10 @@
 	  <li>Guild Bees possess a limited hive mind with one another, often communicating emotions and simple thoughts with others in close proximity. The Guild Bee language, consequently, is a combination of gestures and thought share. Guild Bees can speak vocally but find the sounds other species make difficult to reproduce due to a lack of lips and the appropriate tongue. Additionally, Guild Bees can produce Gilded Nectar from emotions, flower pollen, and the free floating amber light of Aura. This substance is highly sought after for its euphoric effects, and it results in a short term version of the Guild Bee hive mind connection.</li>
 	</ul></li>
 </ul>
+
+<h2>Variations</h2>
+<h3>Teacup</h3>
+<p>Occasionally some individuals will be born notably smaller than the average for a given species. Sol Bats and Rot Rats show this variation extremely rarely due to the generally non-viable prenatal size.</p>
+
+<h3>Titans</h3>
+<p>Occasionally some individuals will be born notably larger than the average for a given species. Titan Flower Dragons are often big enough to be mistaken for landmarks and natural features in the environment. Sometimes the epitaph of "Grove Dragon" is used to describe them. Titan Sea Horses often cannot leave the Ocean as their body shape makes living on land unpleasant or uncomfortable unless constantly shapeshifted. Titan Sea Horses are sometimes called "Leviathans". Titan Rot Rats are uncommon but when they occur they are given the epitaph of "Monarchs". They tend to display odd variations on the common Soul Sickness, and are more prolific with how that sickness bleeds out into others.
