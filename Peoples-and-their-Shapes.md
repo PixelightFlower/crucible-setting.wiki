@@ -2,13 +2,13 @@
 <p>A Summary of the various Peoples of The Wheel, their unique morphologies and abilities.
 
 <h2>Species</h2>
-<h3>Carnal Chimera</h3>
+<h3>Chimera</h3>
 <ul>
-  <li>Chimera can appear as any arrangement of animal like parts as long as it has at least one mouth.</li>
+  <li>Chimera can appear as any arrangement of animal like parts as long as it has at least one mouth. Their size is dependent entirely on how much much organic matter they consume, with a base size based on whatever combination of creatures they currently resemble.</li>
   <li>Native to Swelter</li>
   <li>Maw of Many
     <ul>
-	  <li>Chimera can eat any biological material and incorporate it into their being, this is often used for fashionable body horror. There is no upper limit on this ability, the more things they eat the larger they become. Over time, material is "digested" and those aspects will fade. Chimera are also capable of regurgitating parts of their body if they no longer desire them.</li>
+	  <li>Chimera can eat any biological material and incorporate it into their being, this is often used for fashionable body horror. There is no upper limit on this ability, the more things they eat the larger they become. Over time, material can be"digested" and those aspects will fade. Chimera can selectively maintain certain aspects they enjoy while letting others fade. Chimera are also capable of regurgitating parts of their body if they no longer desire them.</li>
 	</ul></li>
 </ul>
 
