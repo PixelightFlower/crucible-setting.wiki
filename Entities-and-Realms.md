@@ -4,60 +4,6 @@
 
 ![A diagram of the Wheel, 8 worlds arranged in a circle. Clockwise: a world made of white cubes, a world made of teeth and meat, a sunrise world made of orange amber, an industrial world of yellow smog, a black world made of shadows and stars, a green world that looks like a giant tree, a blue world made of two oceans one made of daydreams the other made of nightmares, a purple world that is a maze made of fungi.](https://github.com/PixelightFlower/crucible-setting/assets/103522310/860e2c8c-f6fe-450e-8d31-22c35f84d5ee)
 
-<details>
-<summary><h2>Table of Contents</h2></summary>
-<ul>
-  <li>White
-    <ul>
-      <li><a href="#the-cathedral-of-bone">The Cathedral of Bone</a></li>
-      <li><a href="#Ossiary">Ossiary</a></li>
-    </ul>
-  </li>
-  <li>Red
-    <ul>
-      <li>The Thousand Teeth</li>
-      <li>Swelter</li>
-    </ul>
-  </li>
-  <li>Orange
-    <ul>
-      <li>The Liquid Sun</li>
-      <li>Aura</li>
-    </ul>
-  </li>
-  <li>Yellow
-    <ul>
-      <li>The Precipice Contagion</li>
-      <li>Rot</li>
-    </ul>
-  </li>
-  <li>Green
-    <ul>
-      <li>The Twisting Verdancy</li>
-      <li>Velde</li>
-    </ul>
-  </li>
-  <li>Blue
-    <ul>
-      <li>The Endless Dream</li>
-      <li>Ebb</li>
-    </ul>
-  </li>
-  <li>Violet
-    <ul>
-      <li>The Flower Fields</li>
-      <li>Maze</li>
-    </ul>
-  </li>
-  <li>Black
-    <ul>
-      <li>The Iron Gate</li>
-      <li>Sable</li>
-    </ul>
-  </li>
-</ul>
-</details>
-
 <h2>Entities</h2>
 <h3>The Cathedral of Bone</h3>
 <p>Associated Colour: White <br>
