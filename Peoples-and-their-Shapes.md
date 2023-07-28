@@ -56,29 +56,29 @@
 
 <h3>Sol Bat</h3>
 <ul>
-  <li>Sol Bats are large, bat like bipeds with winged forearms. Large relative to terrestial bats, they generally don't break past a meter in height when standing. Most Sol Bats are furred to some extent, with large ears and developed noses. Their coloration and markings have sun and sky motifs and tend toward gold and sunrise colours. Sol Bat eyes and blood is notably amber coloured.</li>
+  <li>Sol Bats are large, bat like bipeds with winged forearms. Large relative to terrestial bats, they average around a meter in height when standing. Most Sol Bats are furred to some extent, with large ears and developed noses. Their coloration and markings have sun and sky motifs and tend toward gold and sunrise colours. Sol Bat blood and eyes are notably amber coloured.</li>
   <li>Native to Aura</li>
   <li>Inspirational Corona
     <ul>
-	  <li>Sol Bats literally glow with the light of inspiration and charisma. They can use this to shake the souls of those around them, influencing one or more of their soul pigments.</li>
+	  <li>Sol Bats literally glow with the light of inspiration and charisma. They can use this to shake the souls of those around them, influencing one or more of their soul pigments. This can have interesting ramifications as soul pigments directly reflect and define one's mood and manner.</li>
 	</ul></li>
 </ul>
 
 <h3>Rot Rat</h3>
 <ul>
-  <li>Rot Rats are bipedal rodent like people, generally shorter than a meter in height. Their appearance can include rat, opossum, vole or mouse like. They markings have motifs of death, decay and/or flowers. Their appearance is often strongly affected by their unique sickness.</li>
+  <li>Rot Rats are bipedal rodent like people, generally around a meter in height. Their appearance can be rat, opossum, vole or mouse like. Their markings have motifs of death, decay and/or flowers. Their appearance is often strongly affected by their unique sickness.</li>
   <li>Native to Rot</li>
   <li>Soul Borne Sickness
     <ul>
 	  <li>Rot Rats carry a soul borne sickness that resembles a magical curse. This curse causes them to suffer a malady associated with one of their soul pigments. This can cause that pigment to be absent in their life, overactive or otherwise act in a way abnormal. It is possible for this sickness to be passed to others if a Rot Rat were to learn the skill, this is what causes people to view Rot Rats and the realm of Rot to be pariah.</li>
-	  <li>Example, a Red Soul Borne Sickness would cause the Rat to be unable to feel sated or joy from physical pleasures, or it might make them unable to feel intense emotions regardless of the situation, it might also mean they have no meat to their body at all, it could also mean they have vampire like tendencies and need to feed on the blood of others to sustain themselves</li>
+	  <li>Example, a Red Soul Borne Sickness would cause the Rat to be unable to feel sated or joy from physical pleasures, or it might make them unable to feel intense emotions regardless of the situation, it might also mean they have no meat to their body at all, it could also mean they have vampire like tendencies and need to feed on the blood of others to sustain themselves.</li>
 	  <li>Nearly all of these Soul Born Sicknesses cause Rot Rats to be very long lived, often keeping them alive for centuries.</li>
 	</ul></li>
 </ul>
 
 <h3>Flower Dragon</h3>
 <ul>
-  <li>Flower Dragons are quadrapedal dragon like people, most individuals easily 2 meters tall at the shoulders. They have flower motifs in their manes, scales and body shapes as well as literal flowers as part of their bodies in many cases. Flower Dragons have opposable thumbs on all of their limbs and some have more than four limbs overall. Additionally, it is possible for them to stand on their hindlegs but this is unsustainable for long lengths of time.</li>
+  <li>Flower Dragons are quadrupedal dragon like people, most individuals easily 2 meters tall at the shoulders. They have flower motifs in their manes, scales and body shapes as well as literal flowers as part of their bodies in many cases. Flower Dragons have opposable thumbs on all of their limbs and some have more than four limbs overall. Additionally, it is possible for them to stand on their hind legs but this is unsustainable for long lengths of time.</li>
   <li>Native to Velde</li>
   <li>Flower Arcana
     <ul>
@@ -88,16 +88,40 @@
 
 <h3>Bloom Olm</h3>
 <ul>
-  <li>Bloom Olm are long, olm shaped, and dragonic in body type. Technically quadrapedal, they often move like land serpents. Olms are often blind or have very poor eyesight, some have a third eye that can see people's paths of intention but little else. It's often more confusing than not.</li>
+  <li>Bloom Olm are long, olm shaped, and dragonic in body type. Technically quadrupedal, they often move like land serpents. Olms are often blind or have very poor eyesight, some have a third eye that can see people's paths of intention but little else. It's often more confusing than not.</li>
   <li>Native to Maze</li>
   <li>Psionics
     <ul>
-	  <li>Bloom Olm are specially connected with the fungal hivemind of Maze and constantly emit psionic spores around them. These spores create temporary psychic connections with those around them, with longer durations possible with extended contact. This effect is only noticeable when the Olm is "in bloom". Through these connections, Olm can read surface thoughts of people around them.</li>
+	  <li>Bloom Olm are specially connected with the fungal hivemind of Maze and constantly emit psionic spores around them. These spores create temporary psychic connections with those around them, with a longer duration possible with extended contact. This effect is only noticeable when the Olm is "in bloom". Through these connections, Olm can read surface thoughts of people around them.</li>
 	</ul></li>
 </ul>
 
 <h3>Bone Wasp</h3>
+<ul>
+  <li>Bone Wasps make their perfectly geometric homes from leathery bone and fill them with quicksilver nectar. Bone Wasps are tall, angular, and sharp. Their bodies are composed of clearly defined dust white chitinous segments with occasional furred tufts between plates. They have 6 limbs and typically walk on 4 of them when not flying. Bone Wasps speak very little and are notably xenophobic, seeing other species on the Wheel as walking carrion to feed their hives. Bone Wasps are also notable for having two distinct off shoot species branching from them. Dust Moths and Guild Bees developed from the Bone Wasp species when the endless expansionist habits of the Bone Wasps brought them into contact with the Moon of Ebb and the Amber Light of Aura. These eldritch sources of light and power slowly twisted the Bone Wasps, who saw any change in their biology to be anathema. The Bone Wasps left behind by the parent species eventually settled on their respective realms and developed into new species.</li>
+  <li>Native to Ossiary</li>
+  <li>Unity of One
+    <ul>
+	  <li>Bone Wasps possess a complete hive mind, with each individual representing a unit of processing power for the collective. Each Hive is a discrete entity, one that lives through hundreds of individual bodies. The more Bone Wasps within a space, the greater their capacity for reasoning, logic, and long term planning.</li>
+	</ul></li>
+</ul>
 
 <h3>Dust Moth</h3>
+<ul>
+  <li>Moth shaped people that are often fluffy with fur that more resembles feathers. Their colours are generally muted, though under UV light they are covered in intricate patterns and markings. Dust Moths have 6 limbs, one set of hind legs, one set of strong fore arms, and a delicate set of middle limbs. Dust Moths often wear clothing made of their own spun fibers. It has the texture of raw silk when processed.</li>
+  <li>As a discrete species from Bone Wasps, Dust Moths have become native to Sable.</li>
+  <li>Dream Hive
+    <ul>
+	  <li>Dust Moths have a limited hive-mind together, and they can produce "moon nectar" via an unknown ritual excretion that requires many Moths working together. It may or may not have to do with sharing dreams together, among other things. Moon Nectar has transmutation effects and is highly sought after for that purpose. It's also a mild soporific and pain reliever.</li>
+	</ul></li>
+</ul>
 
 <h3>Guild Bee</h3>
+<ul>
+  <li>A caste divided species that resembles bipedal bees, Guild Bees bodies are made of segmented chitin and sections of bristly black and orange fur. Queens are big and pointy and do most of the breeding. Courtiers are her direct handmaidens and whom she takes as lovers. Courtiers take her orders and needs to the later groups. Courtiers are of various sizes but usually have impressive wings. Princeps are the lower order managers that directly manage Workers and are fluffy and pointy. Workers are the smallest and are quite fluffy. The sizes of Guild Bees goes down according to position in the hierarchy. All Guild Bees are gold, black and orange in various bands and patterns. They are chitinous with two legs and four arms. They all have wings, but they are vestigial on Princeps and the Queen. The only reproducing members of the species are the Queen and Courtiers, the rest have vestigial or no discernible sexual organs. While this caste system defines the reproductive and interpersonal habits of Guild Bees, in practice hives tend to be extremely egalitarian and work is divided according to ability.</li>
+  <li>As a discrete species from Bone Wasps, Guild Bees have become native to Aura.</li>
+  <li>Radiant Mind
+    <ul>
+	  <li>Guild Bees possess a limited hive mind with one another, often communicating emotions and simple thoughts with others in close proximity. The Guild Bee language, consequently, is a combination of gestures and thought share. Guild Bees can speak vocally but find the sounds other species make difficult to reproduce due to a lack of lips and the appropriate tongue. Additionally, Guild Bees can produce Gilded Nectar from emotions, flower pollen, and the free floating amber light of Aura. This substance is highly sought after for its euphoric effects, and it results in a short term version of the Guild Bee hive mind connection.</li>
+	</ul></li>
+</ul>
