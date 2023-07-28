@@ -4,7 +4,7 @@
 <h2>Species</h2>
 <h3>Carnal Chimera</h3>
 <ul>
-  <li>Chimera can appear as any arrangement of animal like parts as long has at least one mouth.</li>
+  <li>Chimera can appear as any arrangement of animal like parts as long as it has at least one mouth.</li>
   <li>Native to Swelter</li>
   <li>Maw of Many
     <ul>
