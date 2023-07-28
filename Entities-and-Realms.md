@@ -1,5 +1,7 @@
 # Entities and Their Realms
-![A diagram of the Wheel, 8 worlds arranged in a circle. Clockwise: a world made of white cubes, a world made of teeth and meat, a sunrise world made of orange amber, an industrial world of yellow smog, a black world made of shadows and stars, a green world that looks like a giant tree, a blue world made of two oceans one made of daydreams the other made of nightmares, a purple world that is a maze made of fungi.](/Setting_Bible/images/Wheel_Map.png "Wheel Map by pixelightflower")
+
+![A diagram of the Wheel, 8 worlds arranged in a circle. Clockwise: a world made of white cubes, a world made of teeth and meat, a sunrise world made of orange amber, an industrial world of yellow smog, a black world made of shadows and stars, a green world that looks like a giant tree, a blue world made of two oceans one made of daydreams the other made of nightmares, a purple world that is a maze made of fungi.](https://github.com/PixelightFlower/crucible-setting/assets/103522310/860e2c8c-f6fe-450e-8d31-22c35f84d5ee)
+
 <p>Summary of the various Entities of the Wheel and their associated Realms [The Cathedral of Bone](Entity_Realm.md#the-cathedral-of-bone)</p>
 
 <details>
