@@ -1,6 +1,8 @@
 # Peoples of The Wheel
 <p>A Summary of the various Peoples of The Wheel, their unique morphologies and abilities.
 
+![Wheel_People_Diagram](https://github.com/PixelightFlower/crucible-setting/assets/103522310/eb286fb5-4f23-4b92-b2d6-271d650a4286)
+
 <h2>Species</h2>
 <h3>Chimera</h3>
 <ul>
