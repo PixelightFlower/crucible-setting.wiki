@@ -22,7 +22,7 @@ Themes:
 
 <h3>The Thousand Teeth</h3>
 <p>Associated Colour: Red <br>
-Associated Symbol: Dripping Blood <br>
+Associated Symbol: Three Droplets of Blood <br>
 Associated Element: Blood <br>
 Themes:
 <ul>
