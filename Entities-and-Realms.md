@@ -128,7 +128,7 @@ Themes:
 <p>"We are no more than Meat and no less than Flesh"
 <ul>
   <li>A place of flesh and hunger, dominated by gluttony and lusts.</li>
-  <li>Swelter is often assumed to literally be the body of the Entity The Thousand Teeth, within which its inhabitants have carved homes in its bones and made a meal of its flesh. This is assumed to be the way Chimera were first formed. Houses are often made of bone, objects made of various leathers, ivories and keratin.</li>
+  <li>Swelter is often assumed to literally be the body of the Entity The Thousand Teeth, within which its inhabitants have carved homes in its bones and made a meal of its flesh. This is assumed to be the way Chimera were first formed. Houses are often made of bone, objects made of various leathers, ivories and keratin. Swelter smells heady of rose sweet blood that never seems to cool or congeal. </li>
   <li>Swelter trades in Beads, made of pressed flower petals and probably blood, they’re generally inconsistently formed. Larger amounts come in different shapes.</li>
   <li>Native Inhabitants: Chimera</li>
   <li>Capital City: Dis
@@ -142,7 +142,7 @@ Themes:
 <p>"Live in Every Mote of Sunlight"
 <ul>
   <li>Aura is lit by a sky full of suns and glowing motes of amber light. There is no true night in Aura, the closest is a burnt orange sky and the colour of amber light. Aura is a circular mobius strip, a double sided loop around a massive wobbling mass of amber light.</li>
-  <li>A place of golden and picturesque dawns, vast brass trees that grow crystalline fruit. Globules of liquid light fill the sky called amber lights, the most well known feature of Aura. Life in Aura is often considered exhausting and busy by those not used to its intense pace.</li>
+  <li>A place of golden and picturesque dawns, vast copper trees that grow crystalline fruit. Globules of liquid light called amber lights fill the sky, the most well known feature of Aura. Life in Aura is often considered exhausting and busy by those not used to its intense pace. Aura has a day / night cycle referred to as "twisting". The twist of Aura's mobius strip landmass travels across the strip, twisting the land to and from facing its massive sun. Twist Down, or evening, is bathed in a diffused dusk light barely visible over the horizon. Twist Up, or morning, is as bright as a traditional day might be on our own world.</li>
   <li>Aura trades in thin golden coins called Motes</li>
   <li>Native Inhabitants: Sol Bats, Guild Bees</li>
   <li>Capital City: Halcyon
@@ -155,7 +155,7 @@ Themes:
 <h3>Rot</h3>
 <p>"May Death Drive us to Live"
 <ul>
-  <li>A place abuzz with frantic desperate action, often considered a pariah realm that few outside of Rat Rats willingly enter. Filled with flowers, the scent of semi rotting vegetation and oily smog is pervasive. The cities of Rot are massive sprawling things filled with factory complexes.</li>
+  <li>A place abuzz with frantic desperate action, often considered a pariah realm that few outside of Rat Rats willingly enter. Filled with flowers, the scent of semi rotting vegetation and oily smog is pervasive. The cities of Rot are massive sprawling things filled with factory complexes. Rot constantly constructs itself, cobbled paths leading into paved roads into highways that keep moving forward as the continental treadmill disintegrates behind them. Building toward a sun it can never reach from a void that never stops following. Rot never has a true night, only the diffuse grey of a smog laden afternoon. Where it is closest to Sable, the black of night is quite nearly visible. Stars feebly twinkling in the light polluted sky.</li>
   <li>Rot is filled with various urban acclimated climbing flowers, many with wiry stalks and serrated leaves. Their flowers are heady and chloratic, straining to reach out past the ever present smog.</li>
   <li>Rot trades in Hours, oily silver hexagons with hourglasses on them</li>
   <li>Native Inhabitants: Rot Rats</li>
@@ -169,7 +169,7 @@ Themes:
 <h3>Velde</h3>
 <p>"Grow. Spread. Thrive."
 <ul>
-  <li>An immense arboreal realm filled with twisting trunks and vines and obscenely fruiting canopies, Beautiful, if sinister in that it never stops moving, stops seeking, stops wanting more. Velde is beautiful from a distance, though people not native to the realm are put off by the deep seated societal pressure to create by any means.</li>
+  <li>An immense arboreal realm filled with twisting trunks and vines and obscenely fruiting canopies, Beautiful, if sinister in that it never stops moving, stops seeking, stops wanting more. Velde is beautiful from a distance, though people not native to the realm are put off by the deep seated societal pressure to create by any means. Velde is a world tree growing from the rotting remains of itself, sod made of its own cast off fruit, lit by Aura's Sun above and the twisting Verdant light below.</li>
   <li>Velde doesn't have a specific coinage, relying entirely on barter for created objects</li>
   <li>Native Inhabitants: Flower Dragons</li>
   <li>Capital City: Veradas
@@ -181,7 +181,7 @@ Themes:
 
 <h3>Ebb</h3>
 <p>"Fly in Silent Dreaming."
-<p>Two spokes of the wheel that were forced together by the Endless Twilight when the two entities Endless Dreamer (Cyan) and Twilight Hour (Indigo) fused themselves together. They were known as the conjoined ones, the entity most associated with homosexual lovers as they are generally depicted as two femme, two masc or two gender undefined bodies conjoined together. The Daylight Ocean is a place of archipelagos, floating islands of pleasant day dreams and strange imagery. The Daylight Ocean obfuscates itself with unreliable winds and odd currents. The Silent Sea is a windless sea of dark water, the surface only moves when the creatures beneath slither through its oily waters. The Silent Sea goes from Velde to Sable if you know how to navigate it, but the nightmares stalk its dismal foggy shores.</p>
+<p>Two spokes of the wheel that were forced together by the Endless Twilight when the two entities Endless Dreamer (Cyan) and Twilight Hour (Indigo) fused themselves together. They were known as the conjoined ones, the entity most associated with homosexual lovers as they are generally depicted as two femme, two masc or two gender undefined bodies conjoined together. The Daylight Ocean is a place of archipelagos, floating islands of pleasant day dreams and strange imagery. The Daylight Ocean obfuscates itself with unreliable winds and odd currents. The Silent Sea is a windless sea of dark water, the surface only moves when the creatures beneath slither through its oily waters. The Silent Sea goes from Velde to Sable if you know how to navigate it, but the nightmares stalk its dismal foggy shores. Ebb is generally home to the Moon, a silver orb that travels a circuitous path through The Wheel. Egg's form resembles a dewdrop, with the Daylight Ocean bobbing on its surface and the Silent Sea brooding on its shadowed side. The Moon orbits Ebb as it Ebb turns, creating the classic shifting of moon phases visible from Ebb's surface.</p>
 <ul>
   <li>The Daylight Ocean trades in illusions and dreams as payment for services while the Silent Sea trades in fear and nightmares. They take the shape of silver hoops of various sizes, usually worn as jewelry.</li>
   <li>Native Inhabitants: Dreaming Harts, Sea Horses</li>
@@ -196,7 +196,7 @@ Themes:
 <h3>Maze</h3>
 <p>"Rest Your Mind and Your Heart will soon Follow"
 <ul>
-  <li>An endless maze of caverns, lit in soft tones, scented of nostalgia. A place meant to ensnare the unwary with longed for memories and loving embrace. Easiest to get stuck here while exploring the Daylight Ocean, or as succour for a traveller in the Silent Sea. Filled with luminescent mushrooms, oozing lichen, fields of sporing mushrooms with cloying pollen.</li>
+  <li>An endless maze of caverns, lit in soft tones, scented of nostalgia. A place meant to ensnare the unwary with longed for memories and loving embrace. Easiest to get stuck here while exploring the Daylight Ocean, or as succour for a traveller in the Silent Sea. Filled with luminescent mushrooms, oozing lichen, fields of sporing mushrooms with cloying pollen. If it were possible to view it from the outside, Maze would appear as a gargantuan layer cake of different rock and fungal strata, spirally into itself in tessellating patterns.</li>
   <li>Maze is filled with a vast network of fungus that forms a symbiotic hivemind with its inhabitants. The True capital of Maze exists as a shared hallucination of its denizens, a psychedelic place of metaphor and meaning and distraction. All are equal in the true capital of Maze.</li>
   <li>Maze has no noteworthy trade outside of occasional barter</li>
   <li>Native Inhabitants: Bloom Olm, Dust Moths</li>
