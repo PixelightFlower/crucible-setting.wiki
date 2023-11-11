@@ -143,7 +143,7 @@ Themes:
 <ul>
   <li>Aura is lit by a sky full of suns and glowing motes of amber light. There is no true night in Aura, the closest is a burnt orange sky and the colour of amber light. Aura is a circular mobius strip, a double sided loop around a massive wobbling mass of amber light.</li>
   <li>A place of golden and picturesque dawns, vast copper trees that grow crystalline fruit. Globules of liquid light called amber lights fill the sky, the most well known feature of Aura. Life in Aura is often considered exhausting and busy by those not used to its intense pace. Aura has a day / night cycle referred to as "twisting". The twist of Aura's mobius strip landmass travels across the strip, twisting the land to and from facing its massive sun. Twist Down, or evening, is bathed in a diffused dusk light barely visible over the horizon. Twist Up, or morning, is as bright as a traditional day might be on our own world.</li>
-  <li>Aura trades in thin golden coins called Motes</li>
+  <li>Aura trades in thin hex shaped golden coins called Motes</li>
   <li>Native Inhabitants: Sol Bats, Guild Bees</li>
   <li>Capital City: Halcyon
     <ul>
@@ -157,7 +157,7 @@ Themes:
 <ul>
   <li>A place abuzz with frantic desperate action, often considered a pariah realm that few outside of Rat Rats willingly enter. Filled with flowers, the scent of semi rotting vegetation and oily smog is pervasive. The cities of Rot are massive sprawling things filled with factory complexes. Rot constantly constructs itself, cobbled paths leading into paved roads into highways that keep moving forward as the continental treadmill disintegrates behind them. Building toward a sun it can never reach from a void that never stops following. Rot never has a true night, only the diffuse grey of a smog laden afternoon. Where it is closest to Sable, the black of night is quite nearly visible. Stars feebly twinkling in the light polluted sky.</li>
   <li>Rot is filled with various urban acclimated climbing flowers, many with wiry stalks and serrated leaves. Their flowers are heady and chloratic, straining to reach out past the ever present smog.</li>
-  <li>Rot trades in Hours, oily silver hexagons with hourglasses on them</li>
+  <li>Rot trades in Hours, rectangular silver pieces with hourglasses stamped on them</li>
   <li>Native Inhabitants: Rot Rats</li>
   <li>Capital City: Moulder
     <ul>
